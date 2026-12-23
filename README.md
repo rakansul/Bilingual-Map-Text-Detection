@@ -146,8 +146,6 @@ Training and evaluation ran on a Colab T4 in roughly 1.5 hours. The full procedu
 │   ├── make_sample.py       # Sample set builder
 │   ├── predict.py           # OBB inference with visual & JSON export
 │   └── train.py             # Training entry point
-├── notebooks/
-│   └── make_hero.ipynb      # Generates the hero figure from trained weights
 ├── data/sample/             # 6 Jeddah tiles with ground-truth labels
 ├── assets/                  # Figures and prediction outputs
 ├── docs/                    # Runbook, dataset audit, and metrics
